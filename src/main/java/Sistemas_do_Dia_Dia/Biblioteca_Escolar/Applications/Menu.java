@@ -13,21 +13,13 @@ public class Menu {
     public void menuPrincipal() {
 
         try {
-
             System.out.println("Digite sua matricula");
-
             int matricula = sc.nextInt();
-
             if (aluno.verificarMatricula(matricula)) {
-
                 System.out.println("Matricula Encontrada!");
-
                 System.out.println(aluno);
-
                 if (aluno.verificarMultas()) {
-
                     throw new IllegalArgumentException("Emprestimo bloqueado por multa!");
-
                 } else {
 
                     if (aluno.verificarLivros()) {
